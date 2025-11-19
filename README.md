@@ -144,7 +144,7 @@ Note: Use relative paths (data/books.csv) if you run the script from the project
 
 ***Sharik Ansari***
 
-Email: sharikansariiiiiiiiii@gmail.com
+Email: sharikkha8900@gmail.com
 
 
 
